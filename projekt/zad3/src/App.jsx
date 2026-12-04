@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from "react";
 import { Routes, Route, useParams } from "react-router-dom";
 
@@ -52,20 +51,23 @@ function Home() {
 
     function handleFilter(filters) {
         const result = products.filter((product) => {
-            const matchesCategory =
-                filters.categoryId === "all" ||
-                String(product.categoryId) === filters.categoryId;
+            let matchesCategory = true;
+            let matchesBrand = true;
 
-            const matchesBrand =
-                filters.brand === "all" ||
-                product.brand === filters.brand;
+            if (filters.categoryId !== "") {
+                matchesCategory =
+                    String(product.categoryId) === filters.categoryId;
+            }
+
+            if (filters.brand !== "") {
+                matchesBrand = product.brand === filters.brand;
+            }
 
             return matchesCategory && matchesBrand;
         });
 
         setFilteredProducts(result);
     }
-
     if (loading) {
         return (
             <main className="app">

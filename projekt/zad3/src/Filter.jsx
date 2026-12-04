@@ -2,8 +2,8 @@
 import { useState } from "react";
 
 function Filter({ categories, products, onFilter }) {
-    const [categoryId, setCategoryId] = useState("all");
-    const [brand, setBrand] = useState("all");
+    const [categoryId, setCategoryId] = useState("");
+    const [brand, setBrand] = useState("");
 
     const brands = [
         ...new Set(products.map((product) => product.brand))
@@ -33,7 +33,7 @@ function Filter({ categories, products, onFilter }) {
                             setCategoryId(event.target.value)
                         }
                     >
-                        <option value="all">All categories</option>
+                        <option value="">All categories</option>
 
                         {categories.map((category) => (
                             <option
@@ -58,7 +58,7 @@ function Filter({ categories, products, onFilter }) {
                             setBrand(event.target.value)
                         }
                     >
-                        <option value="all">All brands</option>
+                        <option value="">All brands</option>
 
                         {brands.map((brandName) => (
                             <option key={brandName} value={brandName}>
