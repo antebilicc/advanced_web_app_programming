@@ -1,0 +1,18 @@
+[
+    {
+        "id": "1",
+        "name": "personal"
+    },
+    {
+        "id": "2",
+        "name": "sport"
+    },
+    {
+        "id": "3",
+        "name": "commercial"
+    },
+    {
+        "id": "4",
+        "name": "truck"
+    }
+]

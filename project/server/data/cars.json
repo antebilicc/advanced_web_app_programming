@@ -1,0 +1,32 @@
+
+[
+    { "id": "1", "name": "Megane", "brand": "Renault", "categoryId": "1" },
+    { "id": "2", "name": "Clio", "brand": "Renault", "categoryId": "1" },
+    { "id": "3", "name": "Captur", "brand": "Renault", "categoryId": "1" },
+    { "id": "4", "name": "Golf", "brand": "Volkswagen", "categoryId": "1" },
+    { "id": "5", "name": "Passat", "brand": "Volkswagen", "categoryId": "1" },
+    { "id": "6", "name": "Series 3", "brand": "BMW", "categoryId": "1" },
+
+    { "id": "7", "name": "911", "brand": "Porsche", "categoryId": "2" },
+    { "id": "8", "name": "Cayman", "brand": "Porsche", "categoryId": "2" },
+    { "id": "9", "name": "F8 Tributo", "brand": "Ferrari", "categoryId": "2" },
+    { "id": "10", "name": "488 GTB", "brand": "Ferrari", "categoryId": "2" },
+    { "id": "11", "name": "Huracan", "brand": "Lamborghini", "categoryId": "2" },
+    { "id": "12", "name": "Mustang", "brand": "Ford", "categoryId": "2" },
+
+    { "id": "13", "name": "Trafic", "brand": "Renault", "categoryId": "3" },
+    { "id": "14", "name": "Transit", "brand": "Ford", "categoryId": "3" },
+    { "id": "15", "name": "Master", "brand": "Renault", "categoryId": "3" },
+    { "id": "16", "name": "Sprinter", "brand": "Mercedes-Benz", "categoryId": "3" },
+    { "id": "17", "name": "Ducato", "brand": "Fiat", "categoryId": "3" },
+    { "id": "18", "name": "Crafter", "brand": "Volkswagen", "categoryId": "3" },
+
+    { "id": "19", "name": "Actros", "brand": "Mercedes-Benz", "categoryId": "4" },
+    { "id": "20", "name": "FH", "brand": "Volvo", "categoryId": "4" },
+    { "id": "21", "name": "TGX", "brand": "MAN", "categoryId": "4" },
+    { "id": "22", "name": "R Series", "brand": "Scania", "categoryId": "4" },
+    { "id": "23", "name": "Arocs", "brand": "Mercedes-Benz", "categoryId": "4" },
+    { "id": "24", "name": "XF", "brand": "DAF", "categoryId": "4" },
+    { "id": "25", "name": "T High", "brand": "Renault Trucks", "categoryId": "4" },
+    { "id": "26", "name": "TGS", "brand": "MAN", "categoryId": "4" }
+]
