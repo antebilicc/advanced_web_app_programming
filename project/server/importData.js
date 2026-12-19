@@ -47,10 +47,6 @@ async function importData() {
             }))
         );
 
-        console.log("Uvoz podataka uspješno završen!");
-        console.log("Uvezeno kategorija: " + categories.length);
-        console.log("Uvezeno automobila: " + cars.length);
-
     } catch (error) {
         console.error("Uvoz nije uspio:", error.message);
         process.exitCode = 1;

@@ -10,8 +10,8 @@ const port = process.env.PORT || 3000;
 
 app.use(express.json());
 app.use(cors());
-app.use("/api/categories", require("./routes/categories"));
-app.use("/api/cars", require("./routes/cars"));
+app.use("/categories", require("./routes/categories"));
+app.use("/cars", require("./routes/cars"));
 
 app.use("/api", (_req, res) => {
     res.status(404).json({
@@ -19,9 +19,7 @@ app.use("/api", (_req, res) => {
     });
 });
 
-app.get("/", (_req, res) => {
-    res.send("NPWA API server radi!");
-});
+
 
 async function startServer() {
     try {

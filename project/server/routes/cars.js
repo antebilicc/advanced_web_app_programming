@@ -6,9 +6,9 @@ const Car = require("../models/Car");
 router.get("/", async (req, res) => {
     try {
         const cars = await Car.find().select("-_id");
-        if(!cars){
+        if(cars.length === 0) {
             return res.status(404).json({
-                message: "No cars"
+                message: "Nema auta"
             });
         }
         res.json(cars);
